@@ -1,0 +1,316 @@
+<<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Menu - City West Bakery</title>
+    <style>
+      /* Reset and Base Styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        color: #4a3e3d;
+        background-color: #fbf8f5;
+        line-height: 1.6;
+        padding-top: 80px; /* Prevents header from hiding the hero section */
+      }
+
+      /* Navigation */
+      header {
+        background-color: #ffffff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #d4a373;
+        text-decoration: none;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+      }
+
+      .nav-links li {
+        margin-left: 20px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #4a3e3d;
+        font-weight: 500;
+      } /* FIXED: Added missing closing bracket */
+
+      /* Menu Base Layouts */
+      .menu-hero {
+        text-align: center;
+        padding: 60px 20px;
+        background-color: #f5ebe0;
+      }
+
+      .menu-hero h1 {
+        color: #d4a373;
+        margin-bottom: 10px;
+      }
+
+      .menu-container {
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      .menu-category {
+        margin-bottom: 50px;
+      }
+
+      .category-title {
+        color: #d4a373;
+        border-bottom: 2px solid #e6ccb2;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+      }
+
+      .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 30px;
+      }
+
+      .menu-item {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.02);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .item-title-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .item-description {
+        font-size: 14px;
+        color: #777;
+      }
+
+      .item-price {
+        font-weight: bold;
+        color: #d4a373;
+        margin-top: 15px;
+        text-align: right;
+      }
+
+      .tag {
+        background-color: #e8f5e9;
+        color: #2e7d32;
+        padding: 2px 8px;
+        font-size: 12px;
+        border-radius: 4px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 30px;
+        background-color: #4a3e3d;
+        color: white;
+        margin-top: 60px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav class="nav-container">
+        <a href="index.html" class="logo">🍞 City West Bakery</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="menu-hero">
+      <h1>Our Fresh Menu</h1>
+      <p>Baked fresh daily with organic, locally sourced ingredients.</p>
+    </section>
+
+    <main class="menu-container">
+      <section class="menu-category">
+        <h2 class="category-title">Artisanal Breads</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Classic Country Sourdough</span>
+                <span class="tag vegan">Vegan</span>
+              </div>
+              <p class="item-description">
+                Our signature wild-yeast sourdough crusty loaf. Fermented over
+                48 hours.
+              </p>
+            </div>
+            <span class="item-price">$7.50</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Rosemary & Sea Salt Focaccia</span>
+                <span class="tag vegan">Vegan</span>
+              </div>
+              <p class="item-description">
+                Fluffy Italian bread drizzled with premium olive oil, sea salt,
+                and fresh rosemary.
+              </p>
+            </div>
+            <span class="item-price">$6.00</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Multigrain Harvest Loaf</span>
+              </div>
+              <p class="item-description">
+                Dense, hearty loaf packed with oats, sunflower seeds, and
+                flaxseeds.
+              </p>
+            </div>
+            <span class="item-price">$8.00</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">French Brioche</span>
+              </div>
+              <p class="item-description">
+                Enriched, buttery, and slightly sweet bread. Perfect for French
+                toast.
+              </p>
+            </div>
+            <span class="item-price">$8.50</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-category">
+        <h2 class="category-title">Fresh Pastries</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Butter Croissant</span>
+              </div>
+              <p class="item-description">
+                Flaky, golden-brown layers made with authentic French butter.
+              </p>
+            </div>
+            <span class="item-price">$4.25</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Pain au Chocolat</span>
+              </div>
+              <p class="item-description">
+                Our traditional croissant pastry rolled with premium dark
+                chocolate bars.
+              </p>
+            </div>
+            <span class="item-price">$4.50</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Almond Danish</span>
+              </div>
+              <p class="item-description">
+                Flaky pastry topped with sweet almond cream filling and sliced
+                almonds.
+              </p>
+            </div>
+            <span class="item-price">$4.75</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Cinnamon Scroll</span>
+              </div>
+              <p class="item-description">
+                Soft spiced dough rolled with cinnamon sugar and topped with
+                cream cheese icing.
+              </p>
+            </div>
+            <span class="item-price">$5.00</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="menu-category">
+        <h2 class="category-title">Specialty Cakes & Treats</h2>
+        <div class="menu-grid">
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Lemon Blueberry Loaf</span>
+              </div>
+              <p class="item-description">
+                Zesty sweet lemon cake folded with fresh organic blueberries.
+              </p>
+            </div>
+            <span class="item-price">$4.00</span>
+          </div>
+
+          <div class="menu-item">
+            <div class="item-details">
+              <div class="item-title-row">
+                <span class="item-name">Double Chocolate Fudge Brownie</span>
+                <span class="tag">GF</span>
+              </div>
+              <p class="item-description">
+                Rich, ultra-fudgy chocolate brownie made entirely gluten-free.
+              </p>
+            </div>
+            <span class="item-price">$4.50</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 City West Bakery. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

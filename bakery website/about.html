@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - City West Bakery</title>
+    <style>
+      /* Reset and Base Styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        color: #4a3e3d;
+        background-color: #fbf8f5;
+        line-height: 1.6;
+      }
+
+      /* Navigation */
+      header {
+        background-color: #ffffff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #d4a373;
+        text-decoration: none;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+      }
+
+      .nav-links li {
+        margin-left: 20px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #4a3e3d;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: #d4a373;
+      }
+
+      /* About Hero Header */
+      .about-hero {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+          url("https://images.unsplash.com/photo-1581929955747-01a55e458b49?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8b2xkJTIwZXVyb3BlJTIwdmlsbGFnZXxlbnwwfHwwfHx8MA%3D%3D")
+            no-repeat center center/cover;
+        height: 40vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #ffffff;
+        margin-top: 70px;
+      }
+
+      .about-hero h1 {
+        font-size: 44px;
+        font-family: Georgia, serif;
+      }
+
+      /* Main Content Layout */
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 80px 20px;
+      }
+
+      /* Our Story Section */
+      .story-section {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+        margin-bottom: 80px;
+      }
+
+      @media (max-width: 768px) {
+        .story-section {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .story-text h2 {
+        font-family: Georgia, serif;
+        font-size: 32px;
+        color: #4a3e3d;
+        margin-bottom: 20px;
+      }
+
+      .story-text p {
+        margin-bottom: 15px;
+        font-size: 17px;
+      }
+
+      .story-img {
+        width: 100%;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      /* Values Section */
+      .values-section {
+        background-color: #f3ede4;
+        padding: 60px 20px;
+        border-radius: 8px;
+        text-align: center;
+        margin-bottom: 80px;
+      }
+
+      .values-section h2 {
+        font-family: Georgia, serif;
+        margin-bottom: 40px;
+        font-size: 30px;
+      }
+
+      .values-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;
+      }
+
+      .value-card h3 {
+        color: #d4a373;
+        margin-bottom: 10px;
+        font-size: 20px;
+      }
+
+      /* Team Section */
+      .team-section {
+        text-align: center;
+      }
+
+      .team-section h2 {
+        font-family: Georgia, serif;
+        font-size: 32px;
+        margin-bottom: 40px;
+      }
+
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 30px;
+      }
+
+      .team-member {
+        background: #ffffff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      }
+
+      .team-img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-bottom: 15px;
+      }
+
+      .team-member h3 {
+        margin-bottom: 5px;
+      }
+
+      .team-member span {
+        color: #d4a373;
+        font-weight: 600;
+        font-size: 14px;
+        text-transform: uppercase;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #4a3e3d;
+        color: #fbf8f5;
+        text-align: center;
+        padding: 40px 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <a href="index.html" class="logo">🍞 City West Bakery</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="about-hero">
+      <h1>Our Story</h1>
+    </section>
+
+    <main class="container">
+      <section class="story-section">
+        <div class="story-text">
+          <h2>Baking Traditions Since 2015</h2>
+          <p>
+            City West Bakery started as a small family passion project in the
+            heart of the city. What began as a weekend kitchen experiment with a
+            single sourdough starter quickly grew into a beloved neighborhood
+            gathering place.
+          </p>
+          <p>
+            We believe that exceptional baking requires patience, precision, and
+            the finest local ingredients. Every loaf of bread we shape and every
+            pastry we laminate is made entirely by hand, fresh every single
+            morning.
+          </p>
+        </div>
+        <div>
+          <img
+            src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=600"
+            alt="Flour and dough preparation"
+            class="story-img"
+          />
+        </div>
+      </section>
+
+      <section class="values-section">
+        <h2>What We Stand For</h2>
+        <div class="values-grid">
+          <div class="value-card">
+            <h3>🌱 100% Organic</h3>
+            <p>
+              We source our grains from local, sustainable farms to ensure every
+              bite is natural and healthy.
+            </p>
+          </div>
+          <div class="value-card">
+            <h3>🤝 Community First</h3>
+            <p>
+              City West is our home. We proudly support local events and donate
+              remaining bakes to food shares daily.
+            </p>
+          </div>
+          <div class="value-card">
+            <h3>⏳ Honest Craft</h3>
+            <p>
+              No shortcuts. Our traditional slow-fermentation process takes up
+              to 48 hours for maximum flavor.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-section">
+        <h2>Meet the Bakers</h2>
+        <div class="team-grid">
+          <div class="team-member">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661778029158-e1a758c26bf7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODF8fGhlYWQlMjBjaGVmfGVufDB8fDB8fHww"
+              alt="Head Baker"
+              class="team-img"
+            />
+            <h3>Marcus Vance</h3>
+            <span>Founder & Head Baker</span>
+          </div>
+          <div class="team-member">
+            <img
+              src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8aGVhZCUyMGNoZWZ8ZW58MHx8MHx8fDA%3D"
+              alt="Pastry Chef"
+              class="team-img"
+            />
+            <h3>Hong Chan</h3>
+            <span>Master Pastry Chef</span>
+          </div>
+          <div class="team-member">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1661778091956-15dbe6e47442?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8aGVhZCUyMGNoZWZ8ZW58MHx8MHx8fDA%3D"
+              alt="Sous Baker"
+              class="team-img"
+            />
+            <h3>Joan Elliot</h3>
+            <span>Artisanal Bread Specialist</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>2026 City West Bakery. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

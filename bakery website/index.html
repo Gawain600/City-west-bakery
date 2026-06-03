@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City-West Bakery</title>
+    <style>
+      /* Reset and Base Styles */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        color: #4a3e3d;
+        background-color: #fbf8f5;
+        line-height: 1.6;
+      }
+
+      /* Navigation */
+      header {
+        background-color: #ffffff;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        position: fixed;
+        width: 100%;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+
+      .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: #d4a373;
+        text-decoration: none;
+      }
+
+      .nav-links {
+        display: flex;
+        list-style: none;
+      }
+
+      .nav-links li {
+        margin-left: 20px;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: #4a3e3d;
+        font-weight: 500;
+        transition: color 0.3s;
+      }
+
+      .nav-links a:hover {
+        color: #d4a373;
+      }
+
+      /* Hero Section */
+      .hero {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+          url("https://images.unsplash.com/photo-1509440159596-0249088772ff?q=80&w=1200")
+            no-repeat center center/cover;
+        height: 80vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #ffffff;
+        margin-top: 70px;
+      }
+
+      .hero-content h1 {
+        font-size: 48px;
+        margin-bottom: 20px;
+        font-family: Georgia, serif;
+      }
+
+      .hero-content p {
+        font-size: 20px;
+        margin-bottom: 30px;
+      }
+
+      .btn {
+        display: inline-block;
+        background-color: #d4a373;
+        color: #ffffff;
+        padding: 12px 30px;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+        transition: background 0.3s;
+      }
+
+      .btn:hover {
+        background-color: #bc8a5f;
+      }
+
+      /* Features Section */
+      .section {
+        padding: 80px 20px;
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+      }
+
+      .section-title {
+        font-size: 32px;
+        margin-bottom: 40px;
+        position: relative;
+        font-family: Georgia, serif;
+      }
+
+      .section-title::after {
+        content: "";
+        display: block;
+        width: 50px;
+        height: 3px;
+        background-color: #d4a373;
+        margin: 10px auto 0;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 30px;
+      }
+
+      .card {
+        background: #ffffff;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card-img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+      }
+
+      .card-info {
+        padding: 20px;
+      }
+
+      .card-info h3 {
+        margin-bottom: 10px;
+        color: #4a3e3d;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #4a3e3d;
+        color: #fbf8f5;
+        text-align: center;
+        padding: 40px 20px;
+        margin-top: 40px;
+      }
+
+      footer p {
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <a href="#" class="logo">🍞 City-West Bakery</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Freshly Baked, Every Single Day</h1>
+        <p>
+          Experience the warmth of artisanal breads and sweet pastries crafted
+          with love.
+        </p>
+        <a href="menu.html" class="btn">Explore Our Menu</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="section-title">Our Daily Favorites</h2>
+      <div class="grid">
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?q=80&w=400"
+            alt="Sourdough Bread"
+            class="card-img"
+          />
+          <div class="card-info">
+            <h3>Artisanal Sourdough</h3>
+            <p>
+              Naturally leavened with a crisp, golden crust and a perfectly
+              chewy interior.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=400"
+            alt="Croissants"
+            class="card-img"
+          />
+          <div class="card-info">
+            <h3>Buttery Croissants</h3>
+            <p>
+              Flaky, layered French pastries baked to golden perfection every
+              morning.
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://images.unsplash.com/photo-1582180834946-f3d376b18376?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZmFuY3klMjBjYWtlfGVufDB8fDB8fHww"
+            alt="Gourmet Cakes"
+            class="card-img"
+          />
+          <div class="card-info">
+            <h3>Celebration Cakes</h3>
+            <p>
+              Decadent layers and rich frostings customized for your special
+              moments.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>2026 City-West Bakery. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
